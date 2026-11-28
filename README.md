@@ -71,6 +71,8 @@ class Naji_Al_Sindawi:
 <hr>
 
 <div align="center">
-  
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/naji_11)
+
   <i>"Turning data into intelligence, and intelligence into impact."</i>
 </div>
